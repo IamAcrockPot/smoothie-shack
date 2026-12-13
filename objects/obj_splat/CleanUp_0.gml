@@ -1,0 +1,1 @@
+global.juice += 1;

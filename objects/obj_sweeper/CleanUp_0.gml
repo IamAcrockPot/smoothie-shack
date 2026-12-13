@@ -1,0 +1,1 @@
+global.sweeper -= 1;
